@@ -75,7 +75,7 @@ $('#dUndo').onclick=()=>{if(!hist.length)return;const [hi,was]=hist.pop();if(was
 deckRender();
 
 /* ---------- хотели ---------- */
-const TT={v:'Booking',e:'оценка',f:'публикувана „от“',q:'по запитване'};
+const TT={v:'Booking',h:'Hilton',e:'оценка',f:'публикувана „от“',q:'по запитване'};
 let cur=0;
 function htabs(){$('#htabs').innerHTML=H.map((h,i)=>`<button class="htab ${i===cur?'on':''}" role="tab" aria-selected="${i===cur}" data-i="${i}"><img src="img/${h.ph[0]}.webp" alt="">${h.name}${h.top?' <span class="htop">резервиран</span>':''}${fav[h.id]?' <span class="h">♥</span>':''}</button>`).join('');
  $$('.htab').forEach(b=>b.onclick=()=>{cur=+b.dataset.i;htabs();hpanel();hcenter($('#htabs'),$(`.htab[data-i="${cur}"]`))})}
