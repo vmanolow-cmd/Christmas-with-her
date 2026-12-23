@@ -236,6 +236,7 @@ const CITY=[['Пеша','Хълмът на Замъка около Hilton се �
 ['Билети','Има единични, 24-часови и 72-часови билети. Най-лесно се купуват през приложението BudapestGO. Фуникулерът не е включен.',''],
 ['До Крепостта','Фуникулер от Верижния мост или автобус 16 от Deák Ferenc tér, с обикновен градски билет.',''],
 ['Такси в града','Таксита, Bolt и Uber карат по една и съща регулирана тарифа. Удобно е вечер или за банята Сечени.',''],
+['По празниците','На 25 и 26 декември колите са по-малко и чакането може да е 10–20 мин. Дръжте Bolt, Uber и Főtaxi в телефона, поръчвайте 10–15 мин по-рано, а таксито за 7:25 на 26-и и за 6:50 на 27-и го запазете от рецепцията на Hilton предната вечер.',''],
 ['Сигурност','Не се качвайте при шофьори, които сами ви предлагат превоз на летището. Ползвайте стойката на Főtaxi или приложение.','']];
 $('#air').innerHTML=AIR.map(a=>`<article class="card ac"><div class="ph" style="height:150px"><img src="img/${a[4]}.webp" alt="" loading="lazy"></div><div class="bd"><h3>${a[0]}</h3><p>${a[1]}</p><div class="flags"><span class="fl c">${a[2]}</span></div></div></article>`).join('');
 $('#city').innerHTML=CITY.map(c=>`<article class="card ac tip"><div class="bd"><h3>${c[0]}</h3><p>${c[1]}</p></div></article>`).join('');
@@ -316,7 +317,6 @@ $('#tips').innerHTML=TIPS.map(t=>`<details><summary>${t[0]}</summary><p>${t[1]}<
 const VID=[['MjY8_MDtBUU','Advent Bazilika в 4K','Разходка по коледния базар пред Базиликата, в първия уикенд','m'],
 ['1lIWaKuci4Q','Базарът на Вьорьошмарти','От Deák tér през Fashion Street до площад Вьорьошмарти','m'],
 ['0kCdqc3wFdI','Будапеща в сняг','Разходка от Буда до базара пред Базиликата под силен снеговалеж','m'],
-['JxGckAY0VsM','Вечерен круиз по Дунава','Покрай осветения Парламент, Крепостта и Верижния мост','n'],
 ['Dj9v7DRLsQU','Вечер по брега на Дунава','Парламентът и Верижният мост нощем, в 4K','n'],
 ['sOpZbfZBoD0','Будайската крепост нощем','Крепостта, Парламентът и Дунавът, в 4K HDR','n'],
 ['3a7ACWbBJAI','Зимна разходка по „Андраши“','От Операта до банята Сечени','n'],
@@ -524,5 +524,5 @@ const MQ=matchMedia('(max-width:760px)');
    render()}
   lab.classList.remove('busy');NOTE.textContent='';if(ok){toast(ok===1?'Снимката е качена ♥':ok+' снимки са качени ♥');burst(lab)}};
  load();setInterval(()=>{if(!document.hidden&&ON)load()},60000)})();
-$$('[data-tabs]').forEach(t=>{const bs=[...t.querySelectorAll('.tabbar button')],ps=[...t.querySelectorAll(':scope>.tpane')];bs.forEach((b,i)=>b.onclick=()=>{bs.forEach((x,k)=>x.classList.toggle('on',k==i));ps.forEach((x,k)=>x.hidden=k!=i)})});
+$$('[data-tabs]').forEach(t=>{const bs=[...t.querySelectorAll('.segbar button')],ps=[...t.querySelectorAll(':scope>.tpane')];bs.forEach((b,i)=>b.onclick=()=>{bs.forEach((x,k)=>x.classList.toggle('on',k==i));ps.forEach((x,k)=>x.hidden=k!=i)})});
 })();
