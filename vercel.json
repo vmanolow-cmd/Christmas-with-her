@@ -1,0 +1,4 @@
+{
+  "cleanUrls": true,
+  "functions": { "api/photos.js": { "maxDuration": 30 } }
+}
